@@ -1,0 +1,12 @@
+{
+  "count": 78000,
+  "stride_floats": 8,
+  "voxel_px": 2.5,
+  "clay_size": [
+    1200,
+    896
+  ],
+  "geometry": "front/side silhouette intersection with elliptical cross-sections",
+  "depth_anything_v2": "not run in this offline build; see README for exact model command",
+  "point_file": "dots.bin"
+}
